@@ -2,7 +2,7 @@
 "use strict";
 const OWNER="the-MrWar",REPO="files",ROOT="files";
 const list=document.getElementById("files"),search=document.getElementById("search"),count=document.getElementById("count"),empty=document.getElementById("empty"),error=document.getElementById("error");
-const body=document.body,languageToggle=document.getElementById("languageToggle"),languageLabel=document.getElementById("languageLabel");
+const body=document.body;body.classList.add("intro-finished");const languageToggle=document.getElementById("languageToggle"),languageLabel=document.getElementById("languageLabel");
 let entries=[];
 const raw=path=>`https://raw.githubusercontent.com/${OWNER}/${REPO}/main/${path}`;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -11,7 +11,7 @@ function setLanguage(lang){
  const selected=lang==="fa"?"fa":"en";
  document.documentElement.lang=selected;document.documentElement.dir=selected==="fa"?"rtl":"ltr";body.classList.toggle("fa",selected==="fa");
  document.querySelectorAll("[data-en][data-fa]").forEach(el=>{el.textContent=el.dataset[selected];});
- search.placeholder=search.dataset["placeholder"+selected.toUpperCase()]|| (selected==="fa"?"جستجو بین فایل‌ها...":"Search files...");
+ search.placeholder=search.dataset[selected==="fa"?"placeholderFa":"placeholderEn"]|| (selected==="fa"?"جستجو بین فایل‌ها...":"Search files...");
  search.setAttribute("aria-label",search.placeholder);
  languageLabel.textContent=selected==="en"?"فارسی":"English";
  languageToggle.setAttribute("aria-label",selected==="en"?"Switch to Persian":"Switch to English");
