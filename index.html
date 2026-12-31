@@ -1,39 +1,48 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#07131b">
-  <meta name="description" content="کتابخانه فایل‌های Mr.War؛ ریسورس پک‌ها و فایل‌های قابل دانلود.">
-  <title>Files | the Mr.War</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#05090c"><meta name="description" content="Mr.War file library — resource packs and downloads.">
+<title>Files | theMr.War</title>
+<link rel="icon" href="https://the-mrwar.github.io/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Oxanium:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=5"><script defer src="script.js?v=5"></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="Mr.War Files home"><span class="brand-mark">MW</span><span class="brand-name">THE MR.WAR</span></a>
-    <span class="top-label">FILES</span>
-  </header>
-  <main class="container">
-    <section class="hero">
-      <div class="eyebrow"><span class="pulse"></span> MR.WAR DOWNLOAD CENTER</div>
-      <h1>فایل<span>‌ها</span></h1>
-      <p>ریسورس پک‌ها و فایل‌های منتشرشده توسط Mr.War، همه در یک‌جا.</p>
-    </section>
-    <section class="library" aria-label="فهرست فایل‌ها">
-      <div class="search-wrap">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
-        <input id="search" type="search" placeholder="جستجو بین فایل‌ها..." autocomplete="off" aria-label="جستجو بین فایل‌ها">
-        <kbd>/</kbd>
-      </div>
-      <div class="list-heading"><span>همه فایل‌ها</span><span id="count">در حال بارگذاری...</span></div>
-      <div id="files" class="files-list" aria-live="polite"><div class="loading"><span></span>در حال دریافت فایل‌ها...</div></div>
-      <div id="empty" class="empty" hidden>فایلی با این عبارت پیدا نشد.</div>
-      <div id="error" class="error" hidden>دریافت فایل‌ها با مشکل روبه‌رو شد. کمی بعد دوباره تلاش کنید.</div>
-    </section>
-  </main>
-  <footer><span>THE MR.WAR</span><span>FILE LIBRARY <i>•</i> 2026</span></footer>
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="ambient-particles" id="ambientParticles" aria-hidden="true"></div>
+<header class="site-header scrolled" id="siteHeader">
+  <a class="brand" href="https://the-mrwar.github.io/" aria-label="theMrWar home"><img src="https://the-mrwar.github.io/assets/mrwar-logo.svg" alt=""><span class="brand-word">the<span>Mr.War</span></span></a>
+  <nav class="main-nav" aria-label="Main navigation"><a href="https://the-mrwar.github.io/" data-en="Home" data-fa="خانه">Home</a><a href="#files" data-en="Files" data-fa="فایل‌ها">Files</a></nav>
+  <button class="language-switch" id="languageToggle" type="button" aria-label="Switch to Persian"><span class="language-symbol">◎</span><span id="languageLabel">فارسی</span></button>
+</header>
+<main>
+<section class="files-hero" id="home">
+ <div class="files-hero-grid"></div><div class="files-hero-glow"></div>
+ <div class="files-hero-inner">
+  <div class="files-kicker"><span class="status-dot"></span><span data-en="MR.WAR DOWNLOAD CENTER" data-fa="مرکز دانلود مستر وار">MR.WAR DOWNLOAD CENTER</span></div>
+  <h1 data-en="Files" data-fa="فایل‌ها">Files</h1>
+  <p data-en="Resource packs, tools, and downloads from my gaming world." data-fa="ریسورس پک‌ها، ابزارها و فایل‌های منتشرشده از دنیای گیمینگ من.">Resource packs, tools, and downloads from my gaming world.</p>
+  <div class="files-hero-meta"><span class="meta-line"></span><span data-en="MINECRAFT • GAMING • DOWNLOADS" data-fa="ماینکرفت • گیمینگ • دانلود">MINECRAFT • GAMING • DOWNLOADS</span></div>
+ </div>
+</section>
+<section class="section files-section" id="files">
+ <div class="section-heading"><div class="section-index">01 <span>//</span> <span data-en="LIBRARY" data-fa="کتابخانه">LIBRARY</span></div>
+  <div class="section-title-row"><div><h2 data-en="All Files" data-fa="همه فایل‌ها">All Files</h2><p data-en="Find and download files in one place." data-fa="فایل‌های موردنظرت را جستجو و دریافت کن.">Find and download files in one place.</p></div><div class="heading-side-note" id="count">0 FILES</div></div>
+ </div>
+ <div class="library-panel">
+  <div class="search-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input id="search" type="search" data-placeholder-en="Search files..." data-placeholder-fa="جستجو بین فایل‌ها..." placeholder="Search files..." autocomplete="off" aria-label="Search files"><kbd>/</kbd></div>
+  <div id="files" class="files-list" aria-live="polite"><div class="loading" data-en="Loading files..." data-fa="در حال دریافت فایل‌ها...">Loading files...</div></div>
+  <div id="empty" class="empty" hidden data-en="No files match your search." data-fa="فایلی با این عبارت پیدا نشد.">No files match your search.</div>
+  <div id="error" class="error" hidden data-en="Could not load files. Please try again later." data-fa="دریافت فایل‌ها با مشکل روبه‌رو شد. کمی بعد دوباره تلاش کنید.">Could not load files. Please try again later.</div>
+ </div>
+</section>
+</main>
+<footer class="site-footer">
+ <a class="footer-brand" href="https://the-mrwar.github.io/"><img src="https://the-mrwar.github.io/assets/mrwar-logo.svg" alt=""><span>the<span>Mr.War</span></span></a>
+ <p class="footer-slogan" data-en="PLAY. CREATE. CONQUER YOUR WORLD." data-fa="بازی کن. خلق کن. دنیای خودت را بساز.">PLAY. CREATE. CONQUER YOUR WORLD.</p>
+ <div class="footer-bottom"><span>© <span id="year">2026</span> theMrWar</span><span class="footer-separator">/</span><span data-en="FILE LIBRARY" data-fa="کتابخانه فایل‌ها">FILE LIBRARY</span></div>
+ <a class="back-top" href="#home" aria-label="Back to top">↑</a>
+</footer>
+</body></html>
