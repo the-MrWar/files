@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07131b">
+  <meta name="description" content="کتابخانه فایل‌های Mr.War؛ ریسورس پک‌ها و فایل‌های قابل دانلود.">
+  <title>Files | the Mr.War</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Mr.War Files home"><span class="brand-mark">MW</span><span class="brand-name">THE MR.WAR</span></a>
+    <span class="top-label">FILES</span>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> MR.WAR DOWNLOAD CENTER</div>
+      <h1>فایل<span>‌ها</span></h1>
+      <p>ریسورس پک‌ها و فایل‌های منتشرشده توسط Mr.War، همه در یک‌جا.</p>
+    </section>
+    <section class="library" aria-label="فهرست فایل‌ها">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+        <input id="search" type="search" placeholder="جستجو بین فایل‌ها..." autocomplete="off" aria-label="جستجو بین فایل‌ها">
+        <kbd>/</kbd>
+      </div>
+      <div class="list-heading"><span>همه فایل‌ها</span><span id="count">در حال بارگذاری...</span></div>
+      <div id="files" class="files-list" aria-live="polite"><div class="loading"><span></span>در حال دریافت فایل‌ها...</div></div>
+      <div id="empty" class="empty" hidden>فایلی با این عبارت پیدا نشد.</div>
+      <div id="error" class="error" hidden>دریافت فایل‌ها با مشکل روبه‌رو شد. کمی بعد دوباره تلاش کنید.</div>
+    </section>
+  </main>
+  <footer><span>THE MR.WAR</span><span>FILE LIBRARY <i>•</i> 2026</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
